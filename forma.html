@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Predloži Plažu | Najlepše Plaže Sveta</title>
+  <link rel="stylesheet" href="./css/forma.css">
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+    <nav class="navigacija">
+        <ul class="link-lista">
+            <li><a href="index.html">Početna</a></li>
+            <li><a href="top-plaze.html">Top Plaže</a></li>
+            <li><a href="galerija.html">Galerija</a></li>
+            <li><a href="forma.html">Predloži Plažu</a></li>
+        </ul>
+        <div class="meni-dugme" onclick="prikaziNavigaciju()">☰</div>
+    </nav>
+    <header class="main-header">
+        <h1>Predloži Plažu</h1>
+        <p>Da li znaš za plažu koja zaslužuje da se nađe na listi? Pošalji nam svoj predlog!</p>
+    </header>
+
+    <main class="container">
+        <form class="beach-form">
+        <div class="form-group">
+            <label for="naziv">Naziv plaže</label>
+            <input type="text" id="naziv" name="naziv" placeholder="Unesi naziv plaže" required>
+        </div>
+
+        <div class="form-group">
+            <label for="lokacija">Država / Lokacija</label>
+            <input type="text" id="lokacija" name="lokacija" placeholder="Na primer: Grčka, Španija" required>
+        </div>
+
+        <div class="form-group">
+            <label for="opis">Kratak opis</label>
+            <textarea id="opis" name="opis" rows="5" placeholder="Opiši plažu u par rečenica..." required></textarea>
+        </div>
+
+        <div class="form-group">
+            <label for="slika">Fotografija plaže</label>
+            <input type="file" id="slika" name="slika" required>
+        </div>
+
+        <div class="form-group">
+            <label for="ocene">Ocena (1 - 5)</label>
+            <select id="ocene" name="ocene">
+            <option value="1">1 - Nedovoljno</option>
+            <option value="2">2 - Solidno</option>
+            <option value="3">3 - Lepo</option>
+            <option value="4">4 - Odlično</option>
+            <option value="5">5 - Savršeno</option>
+            </select>
+        </div>
+
+        <button type="submit" class="submit-btn">Pošalji Predlog</button>
+        </form>
+    </main>
+
+    <script src="./js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galerija | Najlepše Plaže Sveta</title>
+    <link rel="stylesheet" href="./css/galerija.css">
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+    <nav class="navigacija">
+        <ul class="link-lista">
+            <li><a href="index.html">Početna</a></li>
+            <li><a href="top-plaze.html">Top Plaže</a></li>
+            <li><a href="galerija.html">Galerija</a></li>
+            <li><a href="forma.html">Predloži Plažu</a></li>
+        </ul>
+        <div class="meni-dugme" onclick="prikaziNavigaciju()">☰</div>
+    </nav>
+
+    <header class="main-header">
+        <h1>Galerija Svetskih Plaža</h1>
+    </header>
+
+    <main class="main-content">
+        <aside class="sidebar">
+            <nav>
+                <ul>
+                    <li><a href="#karibi">Karipsko more</a></li>
+                    <li><a href="#sredozemlje">Sredozemlje</a></li>
+                    <li><a href="#indijski">Indijski okean</a></li>
+                    <li><a href="#tihi">Tihi okean</a></li>
+                    <li><a href="#australija">Australija i Okeanija</a></li>
+                    <li><a href="#azija">Azija</a></li>
+                </ul>
+            </nav>
+        </aside>
+
+        <section class="content">
+
+            <div id="karibi" class="region">
+                <h2>Karipsko more</h2>
+                <p>Karibi su poznati po tirkiznom moru, belom pesku i opuštenoj atmosferi. Ove plaže su sinonim za egzotičan odmor i tropski raj.</p>
+                <div class="grid">
+                    <div class="card">
+                        <img src="./images/aruba.jpg" alt="Bela peščana plaža na Arubi sa tirkiznim morem i palmama">
+                        <h3>Aruba</h3>
+                    </div>
+                    <div class="card">
+                        <img src="./images/kajmanska-ostrva.jpg" alt="Seven Mile Beach na Kajmanskim ostrvima tokom zalaska sunca">
+                        <h3>Kajmanska ostrva</h3>
+                    </div>
+                    <div class="card">
+                        <img src="./images/eagle-beach.jpg" alt="Eagle Beach na Arubi sa čistim morem i ležaljkama u hladu palmi">
+                        <h3>Eagle Beach</h3>
+                    </div>
+                    <div class="card">
+                        <img src="./images/grace-bay.jpg" alt="Grace Bay na ostrvima Turks i Kaikos sa kristalno bistrom vodom">
+                        <h3>Grace Bay</h3>
+                    </div>
+                </div>
+            </div>
+
+            <div id="sredozemlje" class="region">
+                <h2>Sredozemlje</h2>
+                <p>Sredozemne plaže nude spoj istorije, kulture i predivnih pejzaža — od grčkih ostrva do italijanske obale Amalfi.</p>
+                <div class="grid">
+                    <div class="card">
+                        <img src="./images/navagio.jpg" alt="Navagio plaža na Zakintosu sa olupinom broda i visokim liticama">
+                        <h3>Navagio, Grčka</h3>
+                    </div>
+                    <div class="card">
+                        <img src="./images/positano.jpg" alt="Plaža Positano na italijanskoj obali Amalfi sa šarenim kućama uz litice">
+                        <h3>Positano, Italija</h3>
+                    </div>
+                    <div class="card">
+                        <img src="./images/santorini.jpg" alt="Plaža na Santoriniju sa crnim vulkanskim peskom i belim zgradama iznad mora">
+                        <h3>Santorini, Grčka</h3>
+                    </div>
+                    <div class="card">
+                        <img src="./images/zlatni-rat.jpg" alt="Zlatni Rat na Braču u Hrvatskoj, plaža koja menja oblik zbog morskih struja">
+                        <h3>Zlatni Rat, Hrvatska</h3>
+                    </div>
+                </div>
+            </div>
+
+            <div id="indijski" class="region">
+                <h2>Indijski okean</h2>
+                <p>Okean koji krije najluksuznija ostrva sveta — Maldivi, Sejšeli i Mauricijus poznati su po svojim netaknutim lagunama.</p>
+                <div class="grid">
+                    <div class="card">
+                        <img src="./images/maldivi.jpg" alt="Luksuzni bungalovi iznad mora na Maldivima tokom zalaska sunca">
+                        <h3>Maldivi</h3>
+                    </div>
+                    <div class="card">
+                        <img src="./images/anse-source.jpg" alt="Plaža na Sejšelima sa granitnim stenama i palmama">
+                        <h3>Sejšeli</h3>
+                    </div>
+                    <div class="card">
+                        <img src="./images/mauricijus.jpg" alt="Mauricijus plaža sa koralnim grebenima i tirkiznim morem">
+                        <h3>Mauricijus</h3>
+                    </div>
+                    <div class="card">
+                        <img src="./images/reunion.jpg" alt="Reunion ostrvo sa vulkanskim pejzažom i azurnom obalom">
+                        <h3>Reunion</h3>
+                    </div>
+                </div>
+            </div>
+
+            <div id="tihi" class="region">
+                <h2>Tihi okean</h2>
+                <p>Tihi okean nudi egzotične plaže sa beskrajnim horizontom i bogatom morskom faunom — savršen za avanturiste i ronioce.</p>
+                <div class="grid">
+                    <div class="card">
+                        <img src="./images/bora-bora.jpg" alt="Bora Bora sa tirkiznom lagunom i bungalovima iznad vode">
+                        <h3>Bora Bora</h3>
+                    </div>
+                    <div class="card">
+                        <img src="./images/fidzi.jpg" alt="Plaža u Fidžiju sa kokosovim palmama i belim peskom">
+                        <h3>Fidži</h3>
+                    </div>
+                    <div class="card">
+                        <img src="./images/tahiti.jpg" alt="Tahiti plaža okružena tropskom vegetacijom i vulkanskim planinama">
+                        <h3>Tahiti</h3>
+                    </div>
+                    <div class="card">
+                        <img src="./images/palau.jpg" alt="Palau ostrvo sa lagunama i koralnim grebenima u Pacifiku">
+                        <h3>Palau</h3>
+                    </div>
+                </div>
+            </div>
+
+            <div id="australija" class="region">
+                <h2>Australija i Okeanija</h2>
+                <p>Ovaj region kombinuje netaknutu prirodu, prostrane plaže i jedinstven morski svet poput Velikog koralnog grebena.</p>
+                <div class="grid">
+                    <div class="card">
+                        <img src="./images/whitehaven.jpg" alt="Whitehaven Beach u Australiji sa najbeljim peskom na svetu">
+                        <h3>Whitehaven Beach</h3>
+                    </div>
+                    <div class="card">
+                        <img src="./images/bondi-beach.jpg" alt="Bondi Beach u Sidneju sa surferima i zlatnim peskom">
+                        <h3>Bondi Beach</h3>
+                    </div>
+                    <div class="card">
+                        <img src="./images/byron-bay.jpg" alt="Byron Bay plaža u Australiji sa svetionikom i mirnim zalivom">
+                        <h3>Byron Bay</h3>
+                    </div>
+                    <div class="card">
+                        <img src="./images/piha-beach.jpg" alt="Piha plaža na Novom Zelandu sa crnim peskom i liticama">
+                        <h3>Piha Beach</h3>
+                    </div>
+                </div>
+            </div>
+
+            <div id="azija" class="region">
+                <h2>Azija</h2>
+                <p>Azijske plaže spajaju mir, egzotiku i raznolikost — od Tajlanda do Filipina, svaka destinacija ima jedinstven šarm.</p>
+                <div class="grid">
+                    <div class="card">
+                        <img src="./images/el-nido.jpg" alt="El Nido na Filipinima sa lagunama i krečnjačkim stenama">
+                        <h3>El Nido</h3>
+                    </div>
+                    <div class="card">
+                        <img src="./images/railay-beach.jpg" alt="Railay Beach u Tajlandu sa liticama i tirkiznom vodom">
+                        <h3>Railay Beach</h3>
+                    </div>
+                    <div class="card">
+                        <img src="./images/bali.jpg" alt="Bali plaža sa tradicionalnim hramom i palmama uz more">
+                        <h3>Bali</h3>
+                    </div>
+                    <div class="card">
+                        <img src="./images/langkawi.jpg" alt="Langkawi plaža u Maleziji sa zelenim ostrvima u pozadini">
+                        <h3>Langkawi</h3>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="./js/script.js"></script>
+</body>
+</html>

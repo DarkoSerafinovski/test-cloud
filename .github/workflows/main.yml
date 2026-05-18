@@ -1,0 +1,18 @@
+name: CI_CD_Pipeline
+
+on:
+  push:
+    branches: [main] # Pokreće se svaki put kada urade push na main granu
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Preuzimanje koda
+        uses: actions/checkout@v3
+
+      - name: Build Docker slike
+        run: docker build -t seminarski-sajt .
+
+      - name: Status check
+        run: echo "Automatizacija uspesna! Slika je optimizovana."
